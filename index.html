@@ -1,0 +1,1765 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>▶️ASUPAN TERBARUU/title>
+
+<!-- ==============================
+     FACEBOOK / OPEN GRAPH
+     ============================== -->
+
+<meta property="og:title" content="▶️ ASUPAN TERBARUU">
+<meta property="og:description" content="▶️ ASUPAN TERBARUU">
+<meta property="og:type" content="website">
+
+<meta property="og:image"
+      content="https://jpcdn.it/img/86109407b9176fb718e494406e36e8c5.jpg">
+
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<meta property="og:url"
+      content="https://sansgbl28-ship-it.github.io/ENAK-ENAK/">
+
+<!-- ==============================
+     TWITTER / X
+     ============================== -->
+
+<meta name="twitter:card"
+      content="summary_large_image">
+
+<meta name="twitter:title"
+      content="Kumpulan Video">
+
+<meta name="twitter:description"
+      content="Kumpulan Video">
+
+<meta name="twitter:image"
+      content="https://jpcdn.it/img/86109407b9176fb718e494406e36e8c5.jpg">
+
+
+<!-- ==============================
+     HISTATS
+     ============================== -->
+
+<script type="text/javascript">
+
+var _Hasync = _Hasync || [];
+
+_Hasync.push([
+    'Histats.start',
+    '1,5043491,4,0,0,0,00010000'
+]);
+
+_Hasync.push([
+    'Histats.fasi',
+    '1'
+]);
+
+_Hasync.push([
+    'Histats.track_hits',
+    ''
+]);
+
+(function() {
+
+    var hs = document.createElement('script');
+
+    hs.type = 'text/javascript';
+    hs.async = true;
+
+    hs.src = '//s10.histats.com/js15_as.js';
+
+    (
+        document.getElementsByTagName('head')[0] ||
+        document.getElementsByTagName('body')[0]
+    ).appendChild(hs);
+
+})();
+
+</script>
+
+<noscript>
+<a href="/" target="_blank">
+<img src="//sstatic1.histats.com/0.gif?5043491&101"
+     alt="free page hit counter"
+     border="0">
+</a>
+</noscript>
+
+
+<style>
+
+/* ==============================
+   GLOBAL
+   ============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #111;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 30px 20px 50px;
+    text-align: center;
+}
+
+
+/* ==============================
+   LOGO
+   ============================== */
+
+.profile {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 25px;
+}
+
+
+/* ==============================
+   JUDUL
+   ============================== */
+
+h1 {
+    font-size: 42px;
+    line-height: 1.15;
+    margin: 10px 0 45px;
+    font-weight: 800;
+}
+
+
+/* ==============================
+   VIDEO AREA
+   ============================== */
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    margin: 0 auto 15px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #000;
+    display: none;
+}
+
+
+/* ==============================
+   VIDEO
+   ============================== */
+
+.video-player {
+    display: block;
+    width: 100%;
+    max-height: 500px;
+    margin: 0 auto;
+    background: #000;
+
+    transition:
+        filter 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* ==============================
+   BLUR
+   ============================== */
+
+.video-player.blurred {
+
+    filter: blur(14px);
+
+    transform: scale(1.05);
+}
+
+
+/* ==============================
+   CONTINUE OVERLAY
+   ============================== */
+
+.continue-overlay {
+
+    position: absolute;
+    inset: 0;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-direction: column;
+
+    padding: 20px;
+
+    background: rgba(0,0,0,0.45);
+
+    z-index: 10;
+
+    text-align: center;
+}
+
+
+/* ==============================
+   CONTINUE TITLE
+   ============================== */
+
+.continue-title {
+
+    color: white;
+
+    font-size: 25px;
+
+    font-weight: 800;
+
+    margin-bottom: 10px;
+
+    text-shadow:
+        0 2px 5px rgba(0,0,0,0.7);
+}
+
+
+/* ==============================
+   CONTINUE TEXT
+   ============================== */
+
+.continue-text {
+
+    color: white;
+
+    font-size: 15px;
+
+    margin-bottom: 20px;
+
+    text-shadow:
+        0 2px 5px rgba(0,0,0,0.7);
+}
+
+
+/* ==============================
+   BUTTON
+   ============================== */
+
+.continue-button {
+
+    border: none;
+
+    background: #25d366;
+
+    color: white;
+
+    padding: 15px 28px;
+
+    border-radius: 10px;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,0.3);
+}
+
+.continue-button:hover {
+    opacity: 0.9;
+}
+
+.continue-button:active {
+    transform: scale(0.97);
+}
+
+
+/* ==============================
+   STATUS
+   ============================== */
+
+.status {
+
+    display: none;
+
+    margin-bottom: 25px;
+
+    font-size: 15px;
+
+    color: #666;
+}
+
+
+/* ==============================
+   VIDEO LIST
+   ============================== */
+
+.video-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 22px;
+}
+
+
+/* ==============================
+   VIDEO BUTTON
+   ============================== */
+
+.video-button {
+
+    display: flex;
+
+    align-items: center;
+
+    text-decoration: none;
+
+    color: #28638f;
+
+    font-size: 27px;
+
+    font-weight: 500;
+
+    text-align: left;
+
+    cursor: pointer;
+}
+
+.video-button:hover {
+    opacity: 0.8;
+}
+
+
+/* ==============================
+   PLAY ICON
+   ============================== */
+
+.play {
+
+    width: 62px;
+
+    height: 62px;
+
+    min-width: 62px;
+
+    background: #25d366;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-right: 20px;
+}
+
+.play::before {
+
+    content: "";
+
+    margin-left: 5px;
+
+    border-top: 11px solid transparent;
+
+    border-bottom: 11px solid transparent;
+
+    border-left: 17px solid white;
+}
+
+
+/* ==============================
+   MOBILE
+   ============================== */
+
+@media (max-width: 500px) {
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .video-button {
+        font-size: 23px;
+    }
+
+    .play {
+        width: 58px;
+        height: 58px;
+        min-width: 58px;
+    }
+
+    .continue-title {
+        font-size: 21px;
+    }
+
+    .continue-text {
+        font-size: 14px;
+    }
+
+    .continue-button {
+        font-size: 16px;
+        padding: 13px 22px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<div class="container">
+
+
+    <!-- ==============================
+         LOGO
+         ============================== -->
+
+    <img
+        src="https://jpcdn.it/img/454b36b3df56ffb661cfee399699eed0.jpg"
+        class="profile"
+        alt="Video Viral"
+    >
+
+
+    <!-- ==============================
+         TITLE
+         ============================== -->
+
+    <h1>
+        KUMPULAN VIDEO<br>
+        VIRAL
+    </h1>
+
+
+    <!-- ==============================
+         VIDEO PLAYER
+         ============================== -->
+
+    <div
+        id="videoWrapper"
+        class="video-wrapper"
+    >
+
+        <video
+            id="videoPlayer"
+            class="video-player"
+            controls
+            playsinline
+            preload="metadata">
+        </video>
+
+
+        <!-- ==========================
+             CONTINUE OVERLAY
+             ========================== -->
+
+        <div
+            id="continueOverlay"
+            class="continue-overlay"
+        >
+
+            <div class="continue-title">
+                Video dijeda
+            </div>
+
+            <div class="continue-text">
+                Klik tombol di bawah untuk melanjutkan video
+            </div>
+
+            <button
+                id="continueButton"
+                class="continue-button"
+                type="button"
+            >
+                ▶️ Lanjutkan Video
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ==============================
+         STATUS
+         ============================== -->
+
+    <div
+        id="status"
+        class="status">
+        Video sedang diputar...
+    </div>
+
+
+    <!-- ==============================
+         VIDEO LIST
+         ============================== -->
+
+    <div class="video-list">
+
+
+        <!-- VIDEO 01 -->
+
+        <div>
+            <a
+                href="#"
+                class="video-button"
+                onclick="playVideo(
+                    'https://cdn2.videy.co/UBX0ULqN1.mp4',
+                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
+                ); return false;"
+            >
+                <span class="play"></span>
+                Video Viral 01
+            </a>
+        </div>
+
+
+        <!-- VIDEO 02 -->
+
+        <div>
+            <a
+                href="#"
+                class="video-button"
+                onclick="playVideo(
+                    'https://cdn2.videy.co/D8A8MhNw1.mp4',
+                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
+                ); return false;"
+            >
+                <span class="play"></span>
+                Video Viral 02
+            </a>
+        </div>
+
+
+        <!-- VIDEO 03 -->
+
+        <div>
+            <a
+                href="#"
+                class="video-button"
+                onclick="playVideo(
+                    'https://cdn2.videy.co/GWKfLi201.mp4',
+                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
+                ); return false;"
+            >
+                <span class="play"></span>
+                Video Viral 03
+            </a>
+        </div>
+
+
+        <!-- VIDEO 04 -->
+
+        <div>
+            <a
+                href="#"
+                class="video-button"
+                onclick="playVideo(
+                    'https://cdn2.videy.co/2WCMgGqN1.mp4',
+                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
+                ); return false;"
+            >
+                <span class="play"></span>
+                Video Viral 04
+            </a>
+        </div>
+
+
+        <!-- VIDEO 05 -->
+
+        <div>
+            <a
+                href="#"
+                class="video-button"
+                onclick="playVideo(
+                    'https://cdn2.videy.co/2otnBByR1.mp4',
+                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
+                ); return false;"
+            >
+                <span class="play"></span>
+                Video Viral 05
+            </a>
+        </div>
+
+
+        <!-- VIDEO 06 -->
+
+        <div>
+            <a
+                href="#"
+                class="video-button"
+                onclick="playVideo(
+                    'https://cdn2.videy.co/ElveqLNc1.mp4',
+                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
+                ); return false;"
+            >
+                <span class="play"></span>
+                Video Viral 06
+            </a>
+        </div>
+
+
+        <!-- VIDEO 07 -->
+
+        <div>
+            <a
+                href="#"
+                class="video-button"
+                onclick="playVideo(
+                    'https://cdn2.videy.co/nuPVH2td1.mp4',
+                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
+                ); return false;"
+            >
+                <span class="play"></span>
+                Video Viral 07
+            </a>
+        </div>
+
+
+        <!-- VIDEO 08 -->
+
+        <div>
+            <a
+                href="#"
+                class="video-button"
+                onclick="playVideo(
+                    'https://cdn2.videy.co/j0JIPDQb1.mp4',
+                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
+                ); return false;"
+            >
+                <span class="play"></span>
+                Video Viral 08
+            </a>
+        </div>
+
+
+        <!-- VIDEO 09 -->
+
+        <div>
+            <a
+                href="#"
+                class="video-button"
+                onclick="playVideo(
+                    'https://cdn2.videy.co/tR269RaD1.mp4',
+                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
+                ); return false;"
+            >
+                <span class="play"></span>
+                Video Viral 09
+            </a>
+        </div>
+
+
+        <!-- VIDEO 10 -->
+
+        <div>
+            <a
+                href="#"
+                class="video-button"
+                onclick="playVideo(
+                    'https://cdn2.videy.co/bCHom5kN1.mp4',
+                    'https://www.profitableratecpmnetwork.com/jqam5pwjs?key=759fb4084cc926a5cff7602a430c42af'
+                ); return false;"
+            >
+                <span class="play"></span>
+                Video Viral 10
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* ==================================================
+   VARIABLES
+   ================================================== */
+
+let currentVideoUrl = null;
+
+let currentDirectLink = null;
+
+let cycleActive = false;
+
+let redirecting = false;
+
+let restoringFromDirectLink = false;
+
+let restoringVideo = false;
+
+
+/*
+ * Total waktu playback aktual.
+ *
+ * Ini TIDAK mengikuti posisi video secara langsung.
+ * Pause dan seek tidak dihitung.
+ */
+
+let watchedSeconds = 0;
+
+
+/*
+ * Posisi video terakhir yang dihitung.
+ */
+
+let lastVideoTime = null;
+
+
+/*
+ * Apakah timer sedang aktif.
+ */
+
+let watchTimerActive = false;
+
+
+/*
+ * Tahapan pemberhentian.
+ *
+ * 20 = pertama
+ * 50 = kedua
+ * 80 = ketiga
+ *
+ * Setelah 80 tidak ada lagi.
+ */
+
+const stopPoints = [20, 50, 80];
+
+let stopPointIndex = 0;
+
+
+/* ==================================================
+   ELEMENTS
+   ================================================== */
+
+const player =
+    document.getElementById("videoPlayer");
+
+const wrapper =
+    document.getElementById("videoWrapper");
+
+const status =
+    document.getElementById("status");
+
+const overlay =
+    document.getElementById("continueOverlay");
+
+const continueButton =
+    document.getElementById("continueButton");
+
+
+/* ==================================================
+   STORAGE
+   ================================================== */
+
+const STORAGE_KEY =
+    "viral_video_state";
+
+
+/* ==================================================
+   STOP WATCH TIMER
+   ================================================== */
+
+function stopWatchTimer() {
+
+    watchTimerActive = false;
+
+    lastVideoTime = null;
+
+}
+
+
+/* ==================================================
+   START WATCH TIMER
+   ================================================== */
+
+function startWatchTimer() {
+
+    if (!cycleActive) {
+        return;
+    }
+
+    if (overlay.style.display === "flex") {
+        return;
+    }
+
+    if (player.paused) {
+        return;
+    }
+
+    /*
+     * Kalau sudah melewati 3 tahap,
+     * timer tidak perlu lagi menghentikan video.
+     */
+
+    if (stopPointIndex >= stopPoints.length) {
+
+        watchTimerActive = false;
+
+        return;
+
+    }
+
+    watchTimerActive = true;
+
+    lastVideoTime =
+        player.currentTime;
+
+}
+
+
+/* ==================================================
+   SAVE VIDEO STATE
+   ================================================== */
+
+function saveVideoState() {
+
+    if (!currentVideoUrl) {
+        return;
+    }
+
+
+    const state = {
+
+        videoUrl:
+            currentVideoUrl,
+
+        directLink:
+            currentDirectLink,
+
+        time:
+            player.currentTime || 0,
+
+        watchedSeconds:
+            watchedSeconds,
+
+        stopPointIndex:
+            stopPointIndex,
+
+        cycleActive:
+            cycleActive,
+
+        resumeAfterReturn:
+            false
+
+    };
+
+
+    sessionStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify(state)
+    );
+
+}
+
+
+/* ==================================================
+   GET VIDEO STATE
+   ================================================== */
+
+function getVideoState() {
+
+    try {
+
+        const saved =
+            sessionStorage.getItem(
+                STORAGE_KEY
+            );
+
+        if (!saved) {
+            return null;
+        }
+
+        return JSON.parse(saved);
+
+    } catch (error) {
+
+        console.log(error);
+
+        return null;
+
+    }
+
+}
+
+
+/* ==================================================
+   RESET WATCH SESSION
+   ================================================== */
+
+function resetWatchSession() {
+
+    watchedSeconds = 0;
+
+    lastVideoTime = null;
+
+    watchTimerActive = false;
+
+    stopPointIndex = 0;
+
+}
+
+
+/* ==================================================
+   PLAY VIDEO BARU
+   ================================================== */
+
+function playVideo(
+    videoUrl,
+    directLink
+) {
+
+    stopWatchTimer();
+
+
+    /*
+     * Video baru berarti
+     * semua tahapan kembali dari awal.
+     */
+
+    sessionStorage.removeItem(
+        STORAGE_KEY
+    );
+
+
+    currentVideoUrl =
+        videoUrl;
+
+    currentDirectLink =
+        directLink;
+
+    cycleActive =
+        true;
+
+    redirecting =
+        false;
+
+    restoringFromDirectLink =
+        false;
+
+    restoringVideo =
+        false;
+
+
+    resetWatchSession();
+
+
+    overlay.style.display =
+        "none";
+
+    player.classList.remove(
+        "blurred"
+    );
+
+
+    player.src =
+        videoUrl;
+
+    wrapper.style.display =
+        "block";
+
+    status.style.display =
+        "block";
+
+    status.innerHTML =
+        "Memuat video...";
+
+    player.load();
+
+
+    setTimeout(function() {
+
+        wrapper.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+
+    }, 100);
+
+
+    player.addEventListener(
+        "loadedmetadata",
+        function firstLoad() {
+
+            player.removeEventListener(
+                "loadedmetadata",
+                firstLoad
+            );
+
+
+            player.play()
+                .then(function() {
+
+                    status.innerHTML =
+                        "Video sedang diputar...";
+
+                    startWatchTimer();
+
+                })
+                .catch(function() {
+
+                    status.innerHTML =
+                        "Tekan ▶ pada video untuk mulai.";
+
+                });
+
+        }
+    );
+
+}
+
+
+/* ==================================================
+   TIMEUPDATE
+   ================================================== */
+
+player.addEventListener(
+    "timeupdate",
+    function() {
+
+        if (!watchTimerActive) {
+            return;
+        }
+
+        if (!cycleActive) {
+            return;
+        }
+
+        if (player.paused) {
+            return;
+        }
+
+        if (
+            overlay.style.display ===
+            "flex"
+        ) {
+            return;
+        }
+
+        if (restoringVideo) {
+            return;
+        }
+
+
+        /*
+         * Kalau sudah melewati semua
+         * titik pemberhentian, selesai.
+         */
+
+        if (
+            stopPointIndex >=
+            stopPoints.length
+        ) {
+
+            stopWatchTimer();
+
+            return;
+
+        }
+
+
+        const currentTime =
+            player.currentTime;
+
+
+        if (lastVideoTime === null) {
+
+            lastVideoTime =
+                currentTime;
+
+            return;
+
+        }
+
+
+        const difference =
+            currentTime -
+            lastVideoTime;
+
+
+        /*
+         * Hanya menghitung playback
+         * normal.
+         *
+         * Jika user melakukan seek,
+         * loncatannya tidak dihitung.
+         */
+
+        if (
+            difference > 0 &&
+            difference < 1
+        ) {
+
+            watchedSeconds +=
+                difference;
+
+        }
+
+
+        lastVideoTime =
+            currentTime;
+
+
+        /*
+         * Titik berikutnya:
+         *
+         * 20 detik
+         * 50 detik
+         * 80 detik
+         */
+
+        const nextStopPoint =
+            stopPoints[stopPointIndex];
+
+
+        if (
+            watchedSeconds >=
+            nextStopPoint
+        ) {
+
+            stopWatchTimer();
+
+            showContinueOverlay();
+
+        }
+
+    }
+);
+
+
+/* ==================================================
+   SHOW CONTINUE OVERLAY
+   ================================================== */
+
+function showContinueOverlay() {
+
+    stopWatchTimer();
+
+
+    if (!currentVideoUrl) {
+        return;
+    }
+
+
+    /*
+     * Simpan posisi dan progress.
+     */
+
+    saveVideoState();
+
+
+    /*
+     * Pause video.
+     */
+
+    player.pause();
+
+
+    /*
+     * Blur video.
+     */
+
+    player.classList.add(
+        "blurred"
+    );
+
+
+    /*
+     * Tampilkan overlay.
+     */
+
+    overlay.style.display =
+        "flex";
+
+
+    const currentPoint =
+        stopPoints[stopPointIndex];
+
+
+    status.innerHTML =
+        "Video dijeda pada tahap " +
+        currentPoint +
+        " detik.";
+
+}
+
+
+/* ==================================================
+   BUTTON LANJUTKAN
+   ================================================== */
+
+continueButton.addEventListener(
+    "click",
+    function() {
+
+        if (redirecting) {
+            return;
+        }
+
+        if (!currentVideoUrl) {
+            return;
+        }
+
+        if (!currentDirectLink) {
+            return;
+        }
+
+
+        redirecting =
+            true;
+
+
+        /*
+         * Tahap ini dianggap sudah selesai.
+         *
+         * Contoh:
+         *
+         * 20 → menjadi tahap berikutnya 50
+         * 50 → menjadi tahap berikutnya 80
+         * 80 → tidak ada tahap berikutnya
+         */
+
+        stopPointIndex++;
+
+
+        /*
+         * Simpan progress sebelum
+         * pergi ke direct link.
+         */
+
+        saveVideoState();
+
+
+        /*
+         * Tandai bahwa video harus
+         * dilanjutkan ketika kembali.
+         */
+
+        const state =
+            getVideoState();
+
+
+        if (state) {
+
+            state.resumeAfterReturn =
+                true;
+
+
+            sessionStorage.setItem(
+                STORAGE_KEY,
+                JSON.stringify(state)
+            );
+
+        }
+
+
+        /*
+         * Arahkan ke direct link.
+         */
+
+        window.location.href =
+            currentDirectLink;
+
+    }
+);
+
+
+/* ==================================================
+   RESTORE VIDEO
+   ================================================== */
+
+function restoreAfterReturn() {
+
+    const state =
+        getVideoState();
+
+
+    if (!state) {
+        return;
+    }
+
+
+    if (!state.videoUrl) {
+        return;
+    }
+
+
+    if (
+        state.resumeAfterReturn !==
+        true
+    ) {
+
+        return;
+
+    }
+
+
+    restoringFromDirectLink =
+        true;
+
+    restoringVideo =
+        true;
+
+
+    currentVideoUrl =
+        state.videoUrl;
+
+    currentDirectLink =
+        state.directLink;
+
+    cycleActive =
+        true;
+
+    redirecting =
+        false;
+
+
+    /*
+     * Restore total waktu tontonan.
+     */
+
+    watchedSeconds =
+        parseFloat(
+            state.watchedSeconds || 0
+        );
+
+
+    if (
+        !isFinite(watchedSeconds) ||
+        watchedSeconds < 0
+    ) {
+
+        watchedSeconds = 0;
+
+    }
+
+
+    /*
+     * Restore tahap.
+     */
+
+    stopPointIndex =
+        parseInt(
+            state.stopPointIndex || 0,
+            10
+        );
+
+
+    if (
+        !isFinite(stopPointIndex) ||
+        stopPointIndex < 0
+    ) {
+
+        stopPointIndex = 0;
+
+    }
+
+
+    /*
+     * Pastikan maksimal.
+     */
+
+    if (
+        stopPointIndex >
+        stopPoints.length
+    ) {
+
+        stopPointIndex =
+            stopPoints.length;
+
+    }
+
+
+    overlay.style.display =
+        "none";
+
+    player.classList.remove(
+        "blurred"
+    );
+
+
+    wrapper.style.display =
+        "block";
+
+    status.style.display =
+        "block";
+
+    status.innerHTML =
+        "Mengembalikan video...";
+
+
+    player.src =
+        state.videoUrl;
+
+    player.load();
+
+
+    player.addEventListener(
+        "loadedmetadata",
+        function restoredVideo() {
+
+            player.removeEventListener(
+                "loadedmetadata",
+                restoredVideo
+            );
+
+
+            let savedTime =
+                parseFloat(
+                    state.time || 0
+                );
+
+
+            /*
+             * Pastikan posisi valid.
+             */
+
+            if (
+                !isFinite(savedTime) ||
+                savedTime < 0
+            ) {
+
+                savedTime = 0;
+
+            }
+
+
+            /*
+             * Jangan melebihi durasi video.
+             */
+
+            if (
+                isFinite(player.duration) &&
+                savedTime >= player.duration
+            ) {
+
+                savedTime =
+                    0;
+
+            }
+
+
+            try {
+
+                player.currentTime =
+                    savedTime;
+
+            } catch(error) {
+
+                console.log(error);
+
+            }
+
+
+            overlay.style.display =
+                "none";
+
+            player.classList.remove(
+                "blurred"
+            );
+
+
+            restoringVideo =
+                false;
+
+
+            /*
+             * Coba lanjutkan otomatis.
+             */
+
+            player.play()
+                .then(function() {
+
+                    status.innerHTML =
+                        "Video dilanjutkan dari " +
+                        savedTime.toFixed(1) +
+                        " detik.";
+
+
+                    /*
+                     * Timer dilanjutkan
+                     * dari progress sebelumnya.
+                     */
+
+                    lastVideoTime =
+                        player.currentTime;
+
+
+                    if (
+                        stopPointIndex <
+                        stopPoints.length
+                    ) {
+
+                        watchTimerActive =
+                            true;
+
+                    } else {
+
+                        watchTimerActive =
+                            false;
+
+                    }
+
+
+                    restoringFromDirectLink =
+                        false;
+
+
+                    /*
+                     * Hapus flag kembali.
+                     */
+
+                    const updatedState =
+                        getVideoState();
+
+
+                    if (updatedState) {
+
+                        updatedState.resumeAfterReturn =
+                            false;
+
+
+                        sessionStorage.setItem(
+                            STORAGE_KEY,
+                            JSON.stringify(updatedState)
+                        );
+
+                    }
+
+                })
+                .catch(function() {
+
+                    /*
+                     * Jika browser memblokir
+                     * autoplay, user masih bisa
+                     * menekan tombol Play.
+                     */
+
+                    status.innerHTML =
+                        "Tekan ▶ untuk melanjutkan video.";
+
+                    restoringFromDirectLink =
+                        false;
+
+                });
+
+        }
+    );
+
+}
+
+
+/* ==================================================
+   PLAY EVENT
+   ================================================== */
+
+player.addEventListener(
+    "play",
+    function() {
+
+        if (
+            overlay.style.display ===
+            "flex"
+        ) {
+
+            return;
+
+        }
+
+
+        if (
+            restoringFromDirectLink ||
+            restoringVideo
+        ) {
+
+            return;
+
+        }
+
+
+        /*
+         * Kalau masih ada tahap,
+         * timer dilanjutkan.
+         */
+
+        if (
+            stopPointIndex <
+            stopPoints.length
+        ) {
+
+            startWatchTimer();
+
+        }
+
+    }
+);
+
+
+/* ==================================================
+   PAUSE EVENT
+   ================================================== */
+
+player.addEventListener(
+    "pause",
+    function() {
+
+        /*
+         * Pause tidak menghapus
+         * watchedSeconds.
+         */
+
+        stopWatchTimer();
+
+    }
+);
+
+
+/* ==================================================
+   SEEKED EVENT
+   ================================================== */
+
+player.addEventListener(
+    "seeked",
+    function() {
+
+        /*
+         * Posisi baru menjadi titik
+         * awal penghitungan berikutnya.
+         *
+         * Loncatan akibat seek tidak
+         * dihitung sebagai tontonan.
+         */
+
+        if (
+            !player.paused &&
+            overlay.style.display !== "flex"
+        ) {
+
+            lastVideoTime =
+                player.currentTime;
+
+        }
+
+    }
+);
+
+
+/* ==================================================
+   SIMPAN POSISI SAAT MENINGGALKAN HALAMAN
+   ================================================== */
+
+document.addEventListener(
+    "visibilitychange",
+    function() {
+
+        if (
+            document.visibilityState ===
+            "hidden"
+        ) {
+
+            if (
+                currentVideoUrl &&
+                !redirecting
+            ) {
+
+                saveVideoState();
+
+            }
+
+        }
+
+    }
+);
+
+
+/* ==================================================
+   PAGE SHOW
+   ================================================== */
+
+window.addEventListener(
+    "pageshow",
+    function() {
+
+        setTimeout(function() {
+
+            const state =
+                getVideoState();
+
+
+            /*
+             * Restore hanya jika user
+             * sebelumnya menekan
+             * Lanjutkan Video.
+             */
+
+            if (
+                state &&
+                state.resumeAfterReturn === true
+            ) {
+
+                restoreAfterReturn();
+
+            }
+
+        }, 300);
+
+    }
+);
+
+
+/* ==================================================
+   VIDEO SELESAI
+   ================================================== */
+
+player.addEventListener(
+    "ended",
+    function() {
+
+        stopWatchTimer();
+
+        cycleActive =
+            false;
+
+        watchedSeconds =
+            0;
+
+        stopPointIndex =
+            stopPoints.length;
+
+        sessionStorage.removeItem(
+            STORAGE_KEY
+        );
+
+        overlay.style.display =
+            "none";
+
+        player.classList.remove(
+            "blurred"
+        );
+
+        status.innerHTML =
+            "Video selesai.";
+
+    }
+);
+
+</script>
+
+</body>
+</html>
